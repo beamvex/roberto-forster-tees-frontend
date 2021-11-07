@@ -4,6 +4,11 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
+const urlSearchParams = new URLSearchParams(window.location.search);
+
+console.log('start', urlSearchParams.get('access'));
+console.log(window, window.location, window.location.search)
+
 ReactDOM.render(
   <React.StrictMode>
     <App />
